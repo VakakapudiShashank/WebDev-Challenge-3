@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Skybound Aerotech</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- 
+      NEW: Load "General Sans" font as requested 
+    -->
+    <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,600,700,800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* NEW: Apply the "General Sans" font 
+        */
+        body {
+            font-family: 'General Sans', sans-serif;
+        }
+
+        /* Define the fade-in-up animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /*
+           Create animation classes with staggered delays.
+           'animation-fill-mode: both' ensures the element
+           stays in its final state (visible) after the
+           animation ends.
+        */
+        .animate-fade-in-up-1 {
+            animation: fadeInUp 0.6s ease-out 0.2s;
+            animation-fill-mode: both;
+        }
+        .animate-fade-in-up-2 {
+            animation: fadeInUp 0.6s ease-out 0.4s;
+            animation-fill-mode: both;
+        }
+        .animate-fade-in-up-3 {
+            animation: fadeInUp 0.6s ease-out 0.6s;
+            animation-fill-mode: both;
+        }
+        .animate-fade-in-up-4 {
+            animation: fadeInUp 0.6s ease-out 0.8s;
+            animation-fill-mode: both;
+        }
+        .animate-fade-in-up-5 {
+            animation: fadeInUp 0.6s ease-out 1.0s;
+            animation-fill-mode: both;
+        }
+        .animate-fade-in-up-6 {
+            animation: fadeInUp 0.6s ease-out 1.2s;
+            animation-fill-mode: both;
+        }
+        /* NEW: Added 7th animation class for the last card */
+        .animate-fade-in-up-7 {
+            animation: fadeInUp 0.6s ease-out 1.4s;
+            animation-fill-mode: both;
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <!-- Main Container -->
+    <div class="relative min-h-screen flex items-center overflow-hidden">
+        
+        <!-- Background Image and Overlay -->
+        <div class="absolute inset-0 w-full h-full -z-10">
+            <!-- 
+              *** IMPORTANT BACKGROUND IMAGE INSTRUCTIONS ***
+              
+              Your local path 'C:\Users\g4891\...' will NOT work.
+              For this to work on your computer:
+              1. Save this index.html file to a folder.
+              2. Save your image 'Train BG Image.jpeg' in that SAME folder.
+            -->
+            <div class="absolute inset-0 w-full h-full bg-cover bg-center"
+                 style="background-image: url('Train BG Image.jpeg');">
+            </div>
+            
+            <!-- 
+              NEW: Dark Overlay made lighter (bg-black/50) 
+            -->
+            <div class="absolute inset-0 w-full h-full bg-black/50"></div>
+        </div>
+
+        <!-- Content Container -->
+        <div class="relative z-10 w-full container mx-auto px-6 py-20">
+            
+            <!-- Responsive Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Left Column: Text Content -->
+                <div class="flex flex-col">
+                    <p class="text-lg font-bold text-blue-400 uppercase tracking-wider animate-fade-in-up-1">
+                        About
+                    </p>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold my-4 text-white animate-fade-in-up-2">
+                        Skybound Aerotech
+                    </h1>
+                    <p class="text-xl text-gray-300 mb-8 max-w-lg animate-fade-in-up-3">
+                        With over 20 years of experience, we specialize in crafting world-class aviation solutions, ensuring safety, reliability, and innovation at every step.
+                    </p>
+                    <a href="#" 
+                       class="inline-flex items-center gap-2 px-6 py-3 bg-white/5 border border-white/20 rounded-lg text-white font-semibold w-fit
+                              hover:bg-white/10 transition-colors duration-300 group animate-fade-in-up-4">
+                        Learn More
+                        <!-- Arrow Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" 
+                             class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                        </svg>                          
+                    </a>
+                </div>
+
+                <!-- Right Column: Stats Cards -->
+                <div class="flex flex-col gap-6">
+                    
+                    <!-- 
+                      NEW: Card 1 Layout Updated 
+                    -->
+                    <div class="bg-gray-900/60 backdrop-blur-md p-6 rounded-2xl shadow-2xl border border-white/10 
+                                transition-all duration-300 ease-in-out hover:scale-[1.03] hover:border-white/20
+                                animate-fade-in-up-5">
+                        <!-- 
+                          NEW: This flex container stacks on mobile (flex-col)
+                          and goes side-by-side on larger screens (sm:flex-row)
+                        -->
+                        <div class="flex flex-col sm:flex-row items-start gap-5">
+                            <!-- Left: Number -->
+                            <p class="text-5xl font-extrabold text-blue-600">100+</p>
+                            <!-- Right: Text Content -->
+                            <div class="flex-1">
+                                <h3 class="text-xl font-semibold mb-2 text-white">Aircraft Manufactured</h3>
+                                <p class="text-base text-gray-300">
+                                    Designed and delivered over 100 advanced aircraft models, ensuring superior performance, safety, and reliability for global aviation partners.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Nested Grid for the bottom two cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        
+                        <!-- Card 2: Maintenance Contracts -->
+                        <div class="bg-gray-900/60 backdrop-blur-md p-6 rounded-2xl shadow-2xl border border-white/10
+                                    transition-all duration-300 ease-in-out hover:scale-[1.03] hover:border-white/20
+                                    animate-fade-in-up-6">
+                            <p class="text-5xl font-extrabold text-blue-600 mb-3">500+</p>
+                            <h3 class="text-xl font-semibold mb-2 text-white">Maintenance Contracts</h3>
+                            <p class="text-base text-gray-300">
+                                Successfully completed over 500 comprehensive maintenance contracts, enhancing fleet efficiency and minimizing downtime for leading airlines worldwide.
+                            </p>
+                        </div>
+
+                        <!-- Card 3: Global Presence -->
+                        <div class="bg-gray-900/60 backdrop-blur-md p-6 rounded-2xl shadow-2xl border border-white/10
+                                    transition-all duration-300 ease-in-out hover:scale-[1.03] hover:border-white/20
+                                    animate-fade-in-up-7"> <!-- NEW: Updated animation class -->
+                            <p class="text-5xl font-extrabold text-blue-600 mb-3">15+</p>
+                            <h3 class="text-xl font-semibold mb-2 text-white">Global Presence</h3>
+                            <p class="text-base text-gray-300">
+                                Operating in 15+ countries, delivering aviation solutions tailored to diverse markets and fostering global partnerships across the aerospace industry.
+                            </g>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    
+</body>
+</html>
+
